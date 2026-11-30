@@ -1,4 +1,5 @@
 import mongoose, { Schema } from 'mongoose';
+import bcrypt from 'bcrypt';
 
 const userSchema = new Schema(
   {
@@ -29,5 +30,9 @@ const userSchema = new Schema(
     timestamps: true,
   },
 );
+
+userSchema.pre('save'), async function (nextq) {
+    if(!this.isModified)
+}
 
 export const User = mongoose.model('User', userSchema);
