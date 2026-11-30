@@ -6,19 +6,16 @@
   "type": "module",
   "scripts": {
     "start": "node backend/src/index.js",
-    "dev": "nodemon backend/src/index.js"
+    "dev": "node --watch backend/src/index.js"
   },
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/NewSmoke38/intro-to-backend.git"
-  },
-  "author": "Shivani",
+    "type": "git"
+   },
+  "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/NewSmoke38/intro-to-backend/issues"
-  },
-  "homepage": "https://github.com/NewSmoke38/intro-to-backend#readme",
-  "dependencies": {
+   },
+   "dependencies": {
     "bcrypt": "^6.0.0",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
